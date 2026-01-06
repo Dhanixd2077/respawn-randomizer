@@ -1,0 +1,14 @@
+{
+    "geode": "4.10.0",
+    "gd": {
+        "win": "2.2074",
+        "android": "2.2074",
+        "mac": "2.2074",
+        "ios": "2.2074"
+    },
+    "id": "valeria-ue.respawn-randomizer",
+    "name": "Respawn Randomizer",
+    "version": "v0.0.1",
+    "developer": "Valeria UE",
+    "description": "Just a simple randomizer that changes your level to a random one every time you die lol"
+}
