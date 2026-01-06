@@ -1,0 +1,19 @@
+{
+    "commit": "6e33917812f80c6be436b76a086088f117f35368",
+    "version": "v0.0.1",
+    "platforms": ["win", "android64"],
+    "mod": {
+        "download": "https://github.com/Dhanixd2077/respawn-randomizer/releases/download/v0.0.1/valeria-ue.respawn-randomizer-win.geode",
+        "hash": "0923AA2AFE31E7D065EF2A0F4EDE08D594A26E09E554F3867A8EDC14E09DF276",
+        "platforms": {
+            "win": {
+                "download": "https://github.com/Dhanixd2077/respawn-randomizer/releases/download/v0.0.1/valeria-ue.respawn-randomizer-win.geode",
+                "hash": "0923AA2AFE31E7D065EF2A0F4EDE08D594A26E09E554F3867A8EDC14E09DF276"
+            },
+            "android64": {
+                "download": "https://github.com/Dhanixd2077/respawn-randomizer/releases/download/v0.0.1/valeria-ue.respawn-randomizer-android64.geode",
+                "hash": "04D38F03B67E947EDCA74C68AE2A81E6C1FC1326C4FD7FFAE50640C6768E4FD2"
+            }
+        }
+    }
+}
