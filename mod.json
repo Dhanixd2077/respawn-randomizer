@@ -8,7 +8,8 @@
     },
     "id": "valeria-ue.respawn-randomizer",
     "name": "Respawn Randomizer",
-    "version": "v0.0.1",
+    "version": "v1.0.0",
     "developer": "Valeria UE",
     "description": "Just a simple randomizer that changes your level to a random one every time you die lol"
+
 }
